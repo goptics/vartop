@@ -46,7 +46,7 @@ Two more options limit what vartop can do with an instance:
 | `varmq.WithHubReadOnly()` | The instance refuses every request but `GET` with status 403. vartop can show it, but every action on it fails. |
 | `varmq.WithHubNoPayloads()` | The job routes send each job with payload `null` and no result. Job error texts and workflow task reasons are still sent, so keep application data out of them. |
 
-`ConnectHub` needs VarMQ v1.11.0, which is not released yet. Until then, use `go get github.com/goptics/varmq@main`. The wire protocol is [`spec/hub.md`](https://github.com/goptics/varmq/blob/main/spec/hub.md) in the VarMQ repository.
+`ConnectHub` needs VarMQ v1.11.0 or later. The wire protocol is [`spec/hub.md`](https://github.com/goptics/varmq/blob/main/spec/hub.md) in the VarMQ repository.
 
 Each instance keeps one stream open to vartop. vartop sends its usual API requests down the stream, and the instance posts the replies back. The pages, actions and history work as for other servers.
 

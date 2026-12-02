@@ -2,7 +2,7 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-02
 
 First release. Full features need VarMQ v1.11.0 (REST API 1.6.0, hub spec 1.0.0); VarMQ v1.10.0 gets dashboard, grid, worker pages and worker actions.
 
