@@ -11,7 +11,7 @@ First release. Full features need VarMQ v1.11.0 (REST API 1.6.0, hub spec 1.0.0)
 - **`vartop web`**: loopback-only dashboard, collects every configured server while it runs. History in local SQLite store: 24 h of polls, each worker's rates in 5-minute buckets for the server's `history` (`1d`–`30d`).
 - **Dashboard**: completed/s, failed/min, pending, workers by status, 10-minute trend per worker; bulk pause/resume.
 - **Instance grid**: every worker on every instance.
-- **Worker page**: totals, success rate, completed/s and failed/s charts with 1h, 24h, 7d, 30d spans, hover readout; sources graph with strategy and priorities (#15); pause, resume, restart, stop, concurrency slider.
+- **Worker page**: totals, success rate, completed/s and failed/s charts with 1h, 24h, 7d, 30d spans, hover readout; sources graph with strategy and priorities (#15); instance table with status, trouble first (#27); pause, resume, restart, stop, concurrency slider.
 - **Queues**: one row per Queue ID, backend and kind, counts, workers; job list per state; pause/resume (#10, #12).
 - **Job page**: state, wait/run timeline with live timers, attempt errors, payload, result; cancel (#14).
 - **Workflows**: list with state tabs and counts, task DAG with pan/zoom and dependency trace, cancel with or without undo (#11, #18).
