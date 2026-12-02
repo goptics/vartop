@@ -87,8 +87,8 @@ vartop then calls `http://<instance>:8080/varmq`. The API is unauthenticated by 
 
 | VarMQ | What works |
 | --- | --- |
-| v1.10.0 (latest release) | Dashboard, instance grid, worker pages and charts, worker actions |
-| v1.11.0 (not released yet; until then `github.com/goptics/varmq@main`) | Everything: queues, jobs, workflows, the sources graph and hub mode (REST API 1.6.0) |
+| v1.10.0 | Dashboard, instance grid, worker pages and charts, worker actions |
+| v1.11.0 or later | Everything: queues, jobs, workflows, the sources graph and hub mode (REST API 1.6.0) |
 
 Each page says which API version it needs. See [VarMQ API](docs/how-it-works.md#varmq-api) for the routes and what each version adds.
 
